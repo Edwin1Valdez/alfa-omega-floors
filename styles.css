@@ -88,3 +88,30 @@ footer small strong{display:inline-block;margin-bottom:6px;color:white}
 .web-quote input[type=checkbox]{flex:none;margin:5px 0 0;accent-color:#a63351}
 .web-quote .form-note{color:#ddd;font-size:.95rem;margin:12px 0 0}
 .web-quote .form-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Local area pages and home service area navigation */
+.local-home-title{font-size:clamp(48px,6.3vw,90px);line-height:1.05}
+.site-header nav{gap:clamp(12px,1.7vw,30px)}
+@media(max-width:1080px){.site-header nav{gap:12px;font-size:12px}}
+.service-regions{background:#ebeae5;scroll-margin-top:82px}
+.region-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1450px;margin:auto}
+.region-card,.region-answer{background:#fff;border:1px solid var(--line)}
+.region-card>img{width:100%;height:clamp(210px,27vw,360px);display:block;object-fit:cover}
+.region-card>div,.region-answer{padding:clamp(20px,3vw,36px)}
+.region-card h3,.region-project h3,.region-answer h3{font-size:clamp(26px,3vw,38px);line-height:1.14}
+.region-card p,.region-answer p,.region-project p{color:var(--muted)}
+.region-hero{background:#151618;color:#fff;display:grid;grid-template-columns:1.06fr .94fr;min-height:550px}
+.region-hero-copy{padding:clamp(40px,7vw,100px) clamp(22px,5vw,80px);align-self:center}
+.region-hero h1{font-size:clamp(44px,5vw,82px);line-height:1.08;letter-spacing:-1px}
+.region-hero-copy>p:not(.eyebrow):not(.license-number){color:#e3e2df;font-size:18px}
+.region-hero figure{margin:0;position:relative;min-height:350px}
+.region-hero figure img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.region-hero figcaption{position:absolute;bottom:14px;right:14px;background:#111c;color:white;padding:6px 10px;font-size:12px}
+.region-option-photo{width:100%;height:245px;object-fit:cover;display:block}
+.region-detail{background:#ebeae5}
+.region-project{max-width:1450px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.region-text-link,.region-options .price-note a{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.region-answer h3{font-size:26px}
+footer>div{flex-wrap:wrap}
+@media(max-width:900px){.region-hero,.region-project{grid-template-columns:1fr}.region-hero figure{min-height:380px}.region-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.region-hero figure{min-height:280px}.local-home-title{font-size:clamp(42px,12vw,60px)}.hero-copy{padding-top:48px}.hero{min-height:740px}}
